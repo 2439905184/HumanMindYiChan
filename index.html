@@ -19,6 +19,7 @@
     <select onchange="changeBgm(this.value)">
         <option value="">无</option>
         <option value="theme of SSS">theme of SSS</option>
+        <option value="快要坏掉的八音盒">快要坏掉的八音盒</option>
         <option value="calling you-戏画">calling you-戏画</option>
         <option value="ToTiLiN0us - Floating Space">ToTiLiN0us - Floating Space</option>
         <option value="玲音op - Duvet">玲音op - Duvet</option>
@@ -31,6 +32,10 @@
             if (name == "theme of SSS")
             {
                 document.querySelector("audio").src = "ANANT-GARDE EYES、Key Sounds Label - theme of SSS.mp3";
+            }
+            else if (name == "快要坏掉的八音盒")
+            {
+                document.querySelector("audio").src = "快要坏掉的八音盒.mp3";
             }
             else if (name == "calling you-戏画")
             {
